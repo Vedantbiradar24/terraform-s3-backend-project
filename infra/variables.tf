@@ -22,3 +22,8 @@ variable "ami_id" {
 variable "instance_type" {
   default = "t3.micro"
 }
+
+variable "my_ip" {
+  description = "Your IP address for SSH access (CIDR format)"
+  type        = string
+}
